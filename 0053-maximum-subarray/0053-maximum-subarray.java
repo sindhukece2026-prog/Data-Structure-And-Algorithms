@@ -1,13 +1,13 @@
 class Solution {
-    public int maxSubArray(int[] nums) { 
-    int sum = 0;
-      int psum = nums[0];
-        for(int x : nums){
-            sum = Math.max(sum  + x, x);
-            psum = Math.max(psum, sum);
-
+    public int maxSubArray(int[] nums) {
+        int max=0;
+        int submax=nums[0];
+        for(int x:nums){
+            max = Math.max(max+x, x);
+            submax = Math.max(submax, max);
         }
-        return psum;
+
+return submax;
 
 
 
@@ -18,16 +18,13 @@ class Solution {
 
 
 
-
-//----------------------------------------------------
-
-//         int max=0;
-//         int submax=nums[0];
-//             for(int i:nums){
-//             max=Math.max(max+i, i);
-//             submax=Math.max(submax, max);
-//         }
-// return submax;
-                
+    //     int psum=0;
+    //      int subsum=nums[0];
+    //     for(int i:nums){
+           
+    //         psum= Math.max(psum+i, i);
+    //         subsum=Math.max(subsum, psum);
+    //     }
+        // return subsum;
     }
 }
