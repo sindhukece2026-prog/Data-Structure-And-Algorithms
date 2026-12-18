@@ -3,17 +3,17 @@ class Solution {
         int[] ans = new int[2];
         HashMap<Integer, Integer> h = new HashMap<>();
         int i = 0;
-         for(int x :nums){
+        for(int x:nums){
             if(h.containsKey(target-x)){
-                ans[0]= h.get(target-x);
-                ans[1]=i;
+                ans[0] = h.get(target-x);
+                ans[1] = i;
             }
             else{
-                h.put(x,i);
-            }
-            i++;
-         }
-         return ans;
+                h.put(x, i);
+                
+            }i++;
+        }
+        return ans;
 
 
 
@@ -24,20 +24,33 @@ class Solution {
 
 
 
-    //  int[] ans=new int[2];
-    //  HashMap<Integer, Integer> h=new HashMap<>();
-    //  int i=0;
-    //  for(int x:nums){
-    //     if(h.containsKey(target-x)){
-    //         ans[0]= h.get(target-x);
-    //         ans[1]=i;
-    //     }
-    //     else{
-    //         h.put(x,i);
-    //     }
-    //     i++;
-    //  }
-    //    return ans;
-        
+
+
+
+
+
+
+
+
+
+
+
+
+
+    //     int[] ans=new int[2];
+    //    HashMap<Integer, Integer> h=new HashMap<>();
+    //       int i=0;
+    //       for(int x:nums){
+    //         if(h.containsKey(target-x)){
+    //             ans[0]=h.get(target-x);
+    //             ans[1]=i;
+    //         }
+    //         else{
+    //             h.put(x,i);
+    //         }
+    //         i++;
+    //         }
+    //     return ans;
+         
      }
 }
