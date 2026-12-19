@@ -2,7 +2,7 @@ class Solution {
     public List<Integer> findDuplicates(int[] nums) {
         ArrayList<Integer> a = new ArrayList<>();
         HashMap<Integer, Integer>  h = new HashMap<>();
-        for(Integer x : nums){
+        for(int x : nums){
             if(h.containsKey(x)){
                     a.add(x);
             }
